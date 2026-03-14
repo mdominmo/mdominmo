@@ -6,10 +6,8 @@ Currently part of [**@grvc-robotics-lab**](https://github.com/grvc-robotics-lab)
 
 ## What I work on
 
-- **Autonomous UAV systems** — Mission planning, offboard control, and multi-drone coordination using ROS 2 and PX4 Autopilot.
-- **Simulation & infrastructure** — Gazebo-based SITL environments, Docker containers with CUDA/GPU support, and DDS networking across distributed setups.
+- **Autonomous UAV systems** — Mission planning, offboard control, and swarm coordination using ROS 2 and PX4 Autopilot.
 - **Perception in GNSS-denied environments** — Exploring SLAM/VIO pipelines (ORB-SLAM3, OpenVINS) and cooperative localization with UWB ranging.
-- **Trajectory planning** — Differential flatness, trapezoidal velocity profiles, L1 guidance, and Dubins paths for both multirotor and fixed-wing platforms.
 
 ## GitHub stats
 
@@ -20,8 +18,4 @@ Currently part of [**@grvc-robotics-lab**](https://github.com/grvc-robotics-lab)
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=mdominmo&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <i>Building systems that fly — one node at a time.</i>
 </p>
